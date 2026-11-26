@@ -16,9 +16,11 @@ import java.util.UUID;
 @AllArgsConstructor
 @NoArgsConstructor
 public class CustomerDTO {
+    private String customerName;
+
     private UUID id;
-    private String name;
+
     private Integer version;
     private LocalDateTime createdDate;
-    private LocalDateTime updateDate;
+    private LocalDateTime lastModifiedDate;
 }
